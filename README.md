@@ -1,6 +1,6 @@
 # Expense Tracker
 
-Expense Tracker is a Flutter application for recording income and expenses,
+This Expense Tracker is a Flutter application for recording income and expenses,
 monitoring a budget, and viewing spending activity over time. It supports
 account registration and sign-in, transaction CRUD operations, budget
 calculation, category summaries, and weekly, monthly, and yearly charts.
